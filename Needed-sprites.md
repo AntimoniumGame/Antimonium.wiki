@@ -22,7 +22,7 @@ Clothes need on-mob icons for standing and prone.
 * * Torches
 * * Cups  ✔
 * * Cutlery  ✔
-* * Paper
+* * Paper  ✔
 
 * Turfs
 * * Grass 
