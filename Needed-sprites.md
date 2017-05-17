@@ -27,6 +27,6 @@ Clothes need on-mob icons for standing and prone.
 * Turfs
 * * Grass 
 * * Dirt
-* * Cobbles
-* * Stone wall
-* * Wood wall
+* * Cobbles  ✔
+* * Stone wall  ✔
+* * Wood wall  ✔
