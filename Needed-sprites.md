@@ -11,7 +11,7 @@ Clothes need on-mob icons for standing and prone.
 * * Costumes for each role.
 
 * Structures
-* * Torch sconce
+* * Torch sconce  ✔
 * * Anvil  ✔
 * * Forge fire
 * * Bellows
@@ -19,7 +19,7 @@ Clothes need on-mob icons for standing and prone.
 * * Chair  ✔
 
 * Clutter
-* * Torches
+* * Torches  ✔
 * * Cups  ✔
 * * Cutlery  ✔
 * * Paper  ✔
