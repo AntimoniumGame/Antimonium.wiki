@@ -15,8 +15,8 @@ Clothes need on-mob icons for standing and prone.
 * * Anvil  ✔
 * * Forge fire
 * * Bellows
-* * Table
-* * Chair
+* * Table  ✔
+* * Chair  ✔
 
 * Clutter
 * * Torches
