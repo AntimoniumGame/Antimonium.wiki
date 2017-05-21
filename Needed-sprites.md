@@ -13,7 +13,7 @@ Clothes need on-mob icons for standing and prone.
 * Structures
 * * Torch sconce  ✔
 * * Anvil  ✔
-* * Forge fire
+* * Forge fire ✔
 * * Bellows
 * * Table  ✔
 * * Long (multi-part SS13 style) table.
@@ -32,9 +32,9 @@ Clothes need on-mob icons for standing and prone.
 * * Normal/red-hot metal rods for blacksmithing.
 
 * Turfs
-* * Grass 
-* * Dirt
-* * Stone tile floor.
+* * Grass ✔
+* * Dirt ✔
+* * Stone tile floor. ✔
 * * Wooden plank floor.
 * * Cobbles  ✔
 * * Stone wall  ✔
