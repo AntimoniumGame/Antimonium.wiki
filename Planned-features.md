@@ -16,7 +16,8 @@
 * * High stress can cause seizures/heart attacks/panic attacks.
 
 * Farming
-* * Till soil to make farms.
+* * Till soil to make farms. ✔
+* * Dig pits to bury things. ✔
 * * Plant seeds to grow plants.
 * * Harvest plants.
 * * Process grain at the mill to make flour.
