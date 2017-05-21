@@ -1,0 +1,31 @@
+* Blacksmithing
+* * Melt objects and raw metal down in the crucible. ✔
+* * Cast molten metal into new items.
+* * Forge raw metal into new items. ✔
+
+* Stress
+* * Go too long without eating/drinking/seeing light and suffer stress.
+* * High stress can cause seizures/heart attacks/panic attacks.
+
+* Farming
+* * Till soil to make farms.
+* * Plant seeds to grow plants.
+* * Harvest plants.
+* * Process grain at the mill to make flour.
+* * Process cotton at the spinning wheel to make thread.
+
+* Textiles
+* * Spin thread into cloth at the loom.
+* * Dye and embroider cloth to decorate it.
+* * Produce clothes, tapestries, cloth items at the sewing bench.
+
+* Food and drink
+* * High quality food reduces stress.
+* * Drink can have medicinal/buff properties (alcohol reducing pain etc).
+* * High quality ingredients produce high quality food.
+* * Food can rot and spoil.
+* * Food can be poisoned.
+
+* Alchemy
+* * Grind reagents in the mortar and pestle.
+* * Mix reagents at various states and temperatures to synthesise new chemicals.
