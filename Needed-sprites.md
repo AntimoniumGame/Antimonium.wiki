@@ -17,7 +17,7 @@ Clothes need on-mob icons for standing and prone.
 * * Bellows
 * * Table  ✔
 * * Long (multi-part SS13 style) table.
-* * Square table.
+* * Square table  ✔
 * * Chair  ✔
 * * Long (multi-part) couch.
 * * Long (multi-part) bench.
@@ -32,10 +32,10 @@ Clothes need on-mob icons for standing and prone.
 * * Normal/red-hot metal rods for blacksmithing.
 
 * Turfs
-* * Grass ✔
-* * Dirt ✔
-* * Stone tile floor. ✔
-* * Wooden plank floor.
+* * Grass  ✔
+* * Dirt  ✔
+* * Stone tile floor  ✔
+* * Wooden plank floor  ✔
 * * Cobbles  ✔
 * * Stone wall  ✔
 * * Wood wall  ✔
