@@ -28,8 +28,8 @@ Clothes need on-mob icons for standing and prone.
 * * Cups  ✔
 * * Cutlery  ✔
 * * Paper  ✔
-* * Generic in-progress blacksmithing (lump of deformed metal)
-* * Normal/red-hot metal rods for blacksmithing.
+* * Generic in-progress blacksmithing (lump of deformed metal) ✔
+* * Normal/red-hot metal rods for blacksmithing. ✔
 
 * Turfs
 * * Grass  ✔
