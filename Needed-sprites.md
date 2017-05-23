@@ -20,7 +20,6 @@ Clothes need on-mob icons for standing and prone.
 * * Square table  ✔
 * * Chair  ✔
 * * Long (multi-part) couch.
-* * Long (multi-part) bench.
 * * Wooden door.
 
 * Clutter
