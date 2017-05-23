@@ -16,7 +16,7 @@ Clothes need on-mob icons for standing and prone.
 * * Forge fire ✔
 * * Bellows
 * * Table  ✔
-* * Long (multi-part SS13 style) table.
+* * Long (multi-part SS13 style) table. ✔
 * * Square table  ✔
 * * Chair  ✔
 * * Long (multi-part) couch.
