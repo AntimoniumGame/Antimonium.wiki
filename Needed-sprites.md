@@ -23,6 +23,7 @@ Clothes need on-mob icons for standing and prone.
 * * Wooden cask http://www.thegirlsguidetobeer.com/hs-fs/hub/100483/file-10052972-jpg/images/cask-beer.jpg?t=1492625015239&width=361&height=264&name=cask-beer.jpg
 * * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg
 * * Grindstone. http://l7.alamy.com/zooms/afd782ec6fcc42108ce54be187e85c0e/dh-seigneurie-gardens-la-seigneurie-sark-island-millstone-wheel-mill-beadrx.jpg (powered by windmill on Z above, don't need to sprite that, see gearbox.dmi)
+* * If above is too hard, a quern http://gb.fotolibra.com/images/larger-thumbnails/32306-illustration-quern-stone-hand-mill.jpeg will also be sufficient
 * * Torch sconce  ✔
 * * Anvil  ✔
 * * Forge fire ✔
