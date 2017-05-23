@@ -14,6 +14,8 @@ Clothes need on-mob icons for standing and prone.
 * * Generic stone blocks.
 * * Generic metal ingots.
 * * Coloured powder. (red, green, blue, yellow, purple, grey)
+* * Generic thread and cloth
+* * Coloured thread and cloth (red, green, blue, yellow, purple, grey)
 
 * Structures
 * * Alembic http://www.alembic.co.uk/wp-content/uploads/2012/11/an-alembic.png - can be transparent, as it's glass.
