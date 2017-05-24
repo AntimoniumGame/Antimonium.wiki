@@ -32,8 +32,8 @@ Clothes need on-mob icons for standing and prone.
 * * Long (multi-part SS13 style) table. ✔
 * * Square table  ✔
 * * Chair  ✔
-* * Long (multi-part) couch.
-* * Wooden door.
+* * Long (multi-part) couch  ✔
+* * Wooden door
 
 * Clutter
 * * Torches  ✔
