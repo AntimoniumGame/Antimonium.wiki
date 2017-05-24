@@ -51,4 +51,4 @@ Clothes need on-mob icons for standing and prone.
 * * Cobbles  ✔
 * * Stone wall  ✔
 * * Wood wall  ✔
-* * Metal wall
+* * Metal wall  ✔
