@@ -18,11 +18,11 @@ Clothes need on-mob icons for standing and prone.
 * * Coloured thread and cloth (red  ✔, green  ✔, blue  ✔, yellow  ✔, purple  ✔, grey  ✔)
 
 * Structures
-* * Alembic http://www.alembic.co.uk/wp-content/uploads/2012/11/an-alembic.png - can be transparent, as it's glass  ✔
+* * Alembic - can be transparent, as it's glass  ✔
 * * Wooden barrel ✔
 * * Wooden cask ✔
 * * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg
-* * Grindstone. http://l7.alamy.com/zooms/afd782ec6fcc42108ce54be187e85c0e/dh-seigneurie-gardens-la-seigneurie-sark-island-millstone-wheel-mill-beadrx.jpg (powered by windmill on Z above, don't need to sprite that, see gearbox.dmi)  ✔
+* * Grindstone (powered by windmill on Z above, don't need to sprite that, see gearbox.dmi)  ✔
 * * If above is too hard, a quern http://gb.fotolibra.com/images/larger-thumbnails/32306-illustration-quern-stone-hand-mill.jpeg will also be sufficient
 * * Torch sconce  ✔
 * * Anvil  ✔
