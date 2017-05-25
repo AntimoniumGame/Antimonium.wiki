@@ -13,7 +13,7 @@ Clothes need on-mob icons for standing and prone.
 * Materials
 * * Generic stone blocks  ✔
 * * Generic metal ingots
-* * Coloured powder (red, green, blue, yellow, purple ✔, grey ✔)
+* * Coloured powder (red ✔, green ✔, blue ✔, yellow ✔, purple ✔, grey ✔)
 * * Generic thread and cloth
 * * Coloured thread and cloth (red, green, blue, yellow, purple, grey)
 
