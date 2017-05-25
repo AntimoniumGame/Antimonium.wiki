@@ -18,7 +18,7 @@ Clothes need on-mob icons for standing and prone.
 * * Coloured thread and cloth (red  ✔, green  ✔, blue  ✔, yellow  ✔, purple  ✔, grey  ✔)
 
 * Structures
-* * Alembic http://www.alembic.co.uk/wp-content/uploads/2012/11/an-alembic.png - can be transparent, as it's glass.
+* * Alembic http://www.alembic.co.uk/wp-content/uploads/2012/11/an-alembic.png - can be transparent, as it's glass  ✔
 * * Wooden barrel ✔
 * * Wooden cask ✔
 * * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg
