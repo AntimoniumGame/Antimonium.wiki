@@ -11,45 +11,27 @@ Clothes need on-mob icons for standing and prone.
 * * Costumes for each role.
 
 * Materials
-* * Generic stone blocks  ✔
-* * Generic metal ingots  ✔
-* * Coloured powder (red ✔, green ✔, blue ✔, yellow ✔, purple ✔, grey ✔)
-* * Generic thread and cloth  ✔
-* * Coloured thread and cloth (red  ✔, green  ✔, blue  ✔, yellow  ✔, purple  ✔, grey  ✔)
+* * Folded cloth (red, blue, green, yellow, pink, red, orange, purple, grey, white)
 
 * Structures
-* * Alembic - can be transparent, as it's glass  ✔
-* * Wooden barrel ✔
-* * Wooden cask ✔
-* * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg   ✔
-* * Grindstone (powered by windmill on Z above, don't need to sprite that, see gearbox.dmi)  ✔
-* * If above is too hard, a quern http://gb.fotolibra.com/images/larger-thumbnails/32306-illustration-quern-stone-hand-mill.jpeg will also be sufficient
-* * Torch sconce  ✔
-* * Anvil  ✔
-* * Forge fire ✔
-* * Bellows  ✔
-* * Table  ✔
-* * Long (multi-part SS13 style) table. ✔
-* * Square table  ✔
-* * Chair  ✔
-* * Long (multi-part) couch  ✔
-* * Wooden door  ✔
+* * Loom https://yarn-cdn-weblinc.netdna-ssl.com/product_images/schacht-school-loom/579f6c9f69702d366f001c1b/zoom.jpg?c=1471549060
+* * Spinning wheel https://s-media-cache-ak0.pinimg.com/originals/b1/75/fe/b175fee6d955d76b68e19abb978f1c89.jpg
+* * Wooden rack http://www.in.all.biz/img/in/catalog/531580.jpeg
+* * Wooden shelf http://i.ebayimg.com/images/i/220936589883-0-1/s-l1000.jpg
+* * Wooden chest (open and shut) https://s-media-cache-ak0.pinimg.com/736x/4d/ff/e6/4dffe6d1378953f0522efee74a2961ef.jpg
+* * Wooden crate (open and shut ✔) http://vignette2.wikia.nocookie.net/castleminerz/images/e/e7/Wooden-Crate-psd42799.png/revision/latest?cb=20120416011852
 
-* Clutter
-* * Torches  ✔
-* * Cups  ✔
-* * Cutlery  ✔
-* * Paper  ✔
-* * Generic in-progress blacksmithing (lump of deformed metal) ✔
-* * Normal/red-hot metal rods for blacksmithing. ✔
+* Items
+* * Various inhands - cups, utensils, almost everything in code/objects/items.
+* * Glassware (vial, beaker, flask, bottle)
+* * Broken glass shards
+* * Wine bottle
+* * Broken glass bottle
+* * Flagon (wood or clay)
 
 * Turfs
-* * Grass  ✔
-* * Dirt  ✔
-* * Stone tile floor  ✔
-* * Wooden plank floor  ✔
-* * Tiled wall ✔
-* * Cobbles  ✔
-* * Stone wall  ✔
-* * Wood wall  ✔
-* * Metal wall  ✔
+* * Blending edges for grass.
+* * Blending edges for dirt.
+* * Blending edges for cobbles.
+* * Blending edges for wood planks.
+* * Blending edges for stone tiles.
