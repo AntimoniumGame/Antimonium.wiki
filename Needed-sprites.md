@@ -27,7 +27,7 @@ Clothes need on-mob icons for standing and prone.
 * * Torch sconce  ✔
 * * Anvil  ✔
 * * Forge fire ✔
-* * Bellows
+* * Bellows  ✔
 * * Table  ✔
 * * Long (multi-part SS13 style) table. ✔
 * * Square table  ✔
