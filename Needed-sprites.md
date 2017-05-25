@@ -21,7 +21,7 @@ Clothes need on-mob icons for standing and prone.
 * * Alembic - can be transparent, as it's glass  ✔
 * * Wooden barrel ✔
 * * Wooden cask ✔
-* * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg
+* * Still http://chestofbooks.com/food/beverages/Alcohol-Properties/images/Fig-23-steam-heated-pot-still-with-rectifying-head-Cor.jpg   ✔?
 * * Grindstone (powered by windmill on Z above, don't need to sprite that, see gearbox.dmi)  ✔
 * * If above is too hard, a quern http://gb.fotolibra.com/images/larger-thumbnails/32306-illustration-quern-stone-hand-mill.jpeg will also be sufficient
 * * Torch sconce  ✔
