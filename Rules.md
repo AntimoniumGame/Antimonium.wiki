@@ -7,3 +7,4 @@
 1. Don't spam or spew memes outside of #nicememe.
 1. Try to avoid deliberately bringing up firekeg topics like politics.
 1. Stay on topic in the serious discussion channels (#artchat, #coderchat, #general).
+1. Tag any NSFW content appropriately.
