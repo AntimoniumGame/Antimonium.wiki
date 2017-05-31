@@ -36,7 +36,7 @@
 * * Food can be poisoned.
 
 * Alchemy
-* * Grind reagents in the mortar and pestle.
+* * Grind reagents in the mortar and pestle. ✔
 * * Mix reagents at various states and temperatures to synthesise new chemicals.
 
 * Combat system
