@@ -1,8 +1,3 @@
-* Blacksmithing
-* * Melt objects and raw metal down in the crucible. ✔
-* * Cast molten metal into new items.
-* * Forge raw metal into new items. ✔
-
 * Temperature
 * * Hot objects radiate heat. ✔
 * * Materials have a melting and boiling point, and will change state at those points. ✔
@@ -48,7 +43,3 @@
 * * Injure internal organs.
 * * Brain-health-based death mechanic.
 * * Wrestling.
-
-* Poop
-* * :hankey:???
-* * Why do we need to add poop
