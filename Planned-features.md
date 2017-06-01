@@ -15,7 +15,7 @@
 * * Dig pits to bury things. ✔
 * * Plant seeds to grow plants. ✔
 * * Harvest plants. ✔
-* * Process grain at the mill to make flour.
+* * Process grain at the mill to make flour. ✔
 * * Process cotton at the spinning wheel to make thread.
 
 * Textiles
