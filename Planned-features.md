@@ -10,14 +10,6 @@
 * * Go too long without eating/drinking/seeing light and suffer stress.
 * * High stress can cause seizures/heart attacks/panic attacks.
 
-* Farming
-* * Till soil to make farms. ✔
-* * Dig pits to bury things. ✔
-* * Plant seeds to grow plants. ✔
-* * Harvest plants. ✔
-* * Process grain at the mill to make flour. ✔
-* * Process cotton at the spinning wheel to make thread.
-
 * Textiles
 * * Spin thread into cloth at the loom.
 * * Dye and embroider cloth to decorate it.
