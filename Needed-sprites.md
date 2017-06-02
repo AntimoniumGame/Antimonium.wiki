@@ -10,7 +10,6 @@ Clothes need on-mob icons for standing and prone.
 * * Costumes for each role.
 
 * Materials
-* * Wooden logs
 * * Wooden planks
 * * Folded cloth (red, blue, green, yellow, pink, red, orange, purple, grey, white)
 
@@ -26,7 +25,6 @@ Clothes need on-mob icons for standing and prone.
 * * Better stairs.
 
 * Items
-* * Spirit level https://img0.etsystatic.com/065/0/8141123/il_570xN.774494136_sfou.jpg
 * * Pickaxe
 * * Sledgehammer
 * * Various inhands - cups, utensils, almost everything in code/objects/items.
