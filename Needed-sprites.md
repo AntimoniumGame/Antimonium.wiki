@@ -1,7 +1,7 @@
 * Mobs
 * * Dog
 * * * Better movement animation.
-* * * Much better Prone icon.
+* * * Much better prone icon.
 
 Items need world icons (sized relative to the human icon) and held icons (full 32 pixel square, for the inventory)
 Clothes need on-mob icons for standing and prone.
@@ -23,8 +23,12 @@ Clothes need on-mob icons for standing and prone.
 * * Wooden rack http://www.in.all.biz/img/in/catalog/531580.jpeg
 * * Wooden shelf http://i.ebayimg.com/images/i/220936589883-0-1/s-l1000.jpg
 * * Better wooden crate
+* * Better stairs.
 
 * Items
+* * Spirit level https://img0.etsystatic.com/065/0/8141123/il_570xN.774494136_sfou.jpg
+* * Pickaxe
+* * Sledgehammer
 * * Various inhands - cups, utensils, almost everything in code/objects/items.
 * * Glassware (vial, beaker, flask, bottle)
 * * Broken glass shards
@@ -34,12 +38,6 @@ Clothes need on-mob icons for standing and prone.
 
 * Turfs
 * * Sand
-* * Natural stone ground
-* * Natural stone wall
-* * Dirt wall
 * * Better water + animation
-* * Blending edges for grass.
-* * Blending edges for dirt.
-* * Blending edges for cobbles.
 * * Blending edges for wood planks.
 * * Blending edges for stone tiles.
