@@ -35,3 +35,8 @@
 * * Injure internal organs.
 * * Brain-health-based death mechanic.
 * * Wrestling.
+
+* Construction.
+* * Designate foundations for the construction of walls, floors and stairs using the spirit level.
+* * Add materials to the foundations to determine what kind of walls/floors will result.
+* * Finalize construction with the construction hammer to construct the wall/floor.
