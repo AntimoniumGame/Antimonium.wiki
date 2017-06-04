@@ -10,7 +10,6 @@ Clothes need on-mob icons for standing and prone.
 * * Costumes for each role.
 
 * Materials
-* * Wooden planks
 * * Folded cloth (red, blue, green, yellow, pink, red, orange, purple, grey, white)
 
 * Structures
@@ -18,7 +17,6 @@ Clothes need on-mob icons for standing and prone.
 * * Bed
 * * Lectern https://s-media-cache-ak0.pinimg.com/originals/f7/07/27/f70727edbab78acce964d63ca0d645c6.jpg
 * * Loom https://yarn-cdn-weblinc.netdna-ssl.com/product_images/schacht-school-loom/579f6c9f69702d366f001c1b/zoom.jpg?c=1471549060
-* * Spinning wheel https://s-media-cache-ak0.pinimg.com/originals/b1/75/fe/b175fee6d955d76b68e19abb978f1c89.jpg
 * * Wooden rack http://www.in.all.biz/img/in/catalog/531580.jpeg
 * * Wooden shelf http://i.ebayimg.com/images/i/220936589883-0-1/s-l1000.jpg
 * * Better wooden crate
