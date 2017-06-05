@@ -23,7 +23,6 @@ Clothes need on-mob icons for standing and prone.
 * * Better stairs.
 
 * Items
-* * Pickaxe
 * * Sledgehammer
 * * Various inhands - cups, utensils, almost everything in code/objects/items.
 * * Glassware (vial, beaker, flask, bottle)
@@ -33,7 +32,5 @@ Clothes need on-mob icons for standing and prone.
 * * Flagon (wood or clay)
 
 * Turfs
-* * Sand
-* * Better water + animation
 * * Blending edges for wood planks.
 * * Blending edges for stone tiles.
