@@ -1,10 +1,11 @@
+* Health system
+* * Deliver burns.
+* * Injure internal organs.
+* * Brain-health-based death mechanic.
+* * Wrestling.
+
 * Temperature
-* * Hot objects radiate heat. ✔
-* * Materials have a melting and boiling point, and will change state at those points. ✔
-* * Larger objects radiate heat faster. ✔
-* * Hot objects can catch on fire. ✔
-* * Fire can spread to nearby atoms. ✔
-* * Fire damages objects and burns mobs.
+* * Rewrite.
 
 * Stress
 * * Go too long without eating/drinking/seeing light and suffer stress.
@@ -23,15 +24,4 @@
 * * Food can be poisoned.
 
 * Alchemy
-* * Grind reagents in the mortar and pestle. ✔
 * * Mix reagents at various states and temperatures to synthesise new chemicals.
-
-* Combat system
-* * Target specific limbs. ✔
-* * Cause bleeding wounds. ✔
-* * Break limbs. ✔
-* * Sever limbs. ✔
-* * Deliver burns.
-* * Injure internal organs.
-* * Brain-health-based death mechanic.
-* * Wrestling.
