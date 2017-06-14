@@ -15,10 +15,10 @@ Clothes need on-mob icons for standing and prone.
 * Structures
 * * Trees
 * * Bed
-* * Lectern https://s-media-cache-ak0.pinimg.com/originals/f7/07/27/f70727edbab78acce964d63ca0d645c6.jpg ✔
+* * Lectern ✔
 * * Loom https://yarn-cdn-weblinc.netdna-ssl.com/product_images/schacht-school-loom/579f6c9f69702d366f001c1b/zoom.jpg?c=1471549060
 * * Wooden rack http://www.in.all.biz/img/in/catalog/531580.jpeg
-* * Wooden shelf http://i.ebayimg.com/images/i/220936589883-0-1/s-l1000.jpg
+* * Wooden shelf  ✔
 * * Better wooden crate
 * * Better stairs.
 
