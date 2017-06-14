@@ -10,7 +10,7 @@ Clothes need on-mob icons for standing and prone.
 * * Costumes for each role.
 
 * Materials
-* * Folded cloth (red, blue, green, yellow, pink, red, orange, purple, grey, white)
+* * Folded cloth (red, blue, green, yellow, pink, orange, purple, grey, white)
 
 * Structures
 * * Trees
